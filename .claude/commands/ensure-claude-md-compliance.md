@@ -1,0 +1,1 @@
+Read CLAUDE.md and .claude/standards.md, and based on the current task either .claude/implementation.md, .claude/planning.md or .claude/documentation.md. Ensure you comply with the operating procedure.
